@@ -1,0 +1,1 @@
+Paths allow [[Agent]]s to travel between locations using specific transportation methods. Paths allow one or more methods of transportation.

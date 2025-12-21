@@ -1,0 +1,6 @@
+- Import a road map.
+- Convert the road map into a functional simulation environment.
+- Spawn buildings in the simulation environment
+- Spawn agents in the simulation environment
+- Simulate Agents travelling between buildings
+- Implement a basic network analysis view that can show agents travelling between buildings (optionally travelling on the network)

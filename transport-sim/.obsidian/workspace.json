@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "83949e960cc0d9f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "4437476f571d1859",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4daaab84a3206aaf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Transport Simulator.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Transport Simulator"
+            }
+          },
+          {
+            "id": "a6b081b861551e0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Application Domain/Import-Export Maps.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Import-Export Maps"
+            }
+          },
+          {
+            "id": "63e61418a297061d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Content Domain/Network (Paths).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Network (Paths)"
+            }
+          },
+          {
+            "id": "d34850cfa6832168",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Map Editor/Map Editor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Map Editor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "c1424fcae08955f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d2856c2303e5d76b",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "47c99f21b6a60d4d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a7cded59153e449",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "67037af34f345545",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "14d66209df5fcf8e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0f033ca411d52d80",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5c9be05caf95f1b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5e72626fcdbcd0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abdfb0e6267f03f0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Transport Simulator.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Transport Simulator"
+            }
+          },
+          {
+            "id": "ec9e63ee779e9a41",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Transport Simulator.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Transport Simulator"
+            }
+          },
+          {
+            "id": "af3f47944ccbeb24",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8f5d4d4955e553f9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "76ef8669a2f0d57b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Transport Simulator.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Transport Simulator"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4daaab84a3206aaf",
+  "lastOpenFiles": [
+    "Map Editor/Map Editor.md",
+    "Map.md",
+    "Transport Simulator.md",
+    "Content Domain/Network (Paths).md",
+    "Simulation Domain/Agent Pathing.md",
+    "Simulation Domain/Agent.md",
+    "Application Domain/Import-Export Maps.md",
+    "Simulation Domain/Agent Decisions.md",
+    "Simulation Domain/Agent Interactions.md",
+    "Content Domain/Vehicles.md",
+    "Content Domain/Buildings.md",
+    "Checkpoint 1.md",
+    "Application Domain/UI.md",
+    "Map Editor",
+    "Content Domain",
+    "Simulation Domain",
+    "Application Domain",
+    "Welcome.md"
+  ]
+}
